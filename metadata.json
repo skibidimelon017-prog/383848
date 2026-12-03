@@ -1,0 +1,8 @@
+{
+  "name": "Remix ClipCraft AI",
+  "description": "Automatically transform long videos into viral vertical clips with AI-generated highlights and dynamic subtitles using Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
